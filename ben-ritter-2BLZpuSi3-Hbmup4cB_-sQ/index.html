@@ -239,6 +239,23 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
 .as-delta.bad{color:var(--bad)}
 .as-delta.flat{color:var(--slate)}
 .area-stats-secondary{display:flex;justify-content:space-between;font-size:12.5px;color:var(--charcoal);margin-bottom:20px}
+
+.ideal-cal{background:var(--white);border:1px solid var(--cloud);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);margin-bottom:20px}
+.ideal-cal-head{font-size:14.5px;font-weight:600;color:var(--charcoal);margin-bottom:8px}
+.ideal-cal-note{font-size:12.5px;color:var(--slate);line-height:1.5;margin-bottom:12px}
+.ideal-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:4px}
+.ideal-cal-dow{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--slate);text-align:center;padding-bottom:4px}
+.ideal-cal-day{position:relative;aspect-ratio:1;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12.5px;font-weight:600;color:var(--charcoal);background:var(--paper)}
+.ideal-cal-day.pad{background:transparent}
+.ideal-cal-day.today{box-shadow:inset 0 0 0 2px var(--gold)}
+.ideal-cal-day.target{background:var(--red);color:var(--white)}
+.ideal-cal-day.lease:not(.target){box-shadow:inset 0 0 0 2px var(--bad);color:var(--bad)}
+.ideal-cal-num{line-height:1}
+.ideal-cal-tag{position:absolute;bottom:-2px;font-size:7px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+.ideal-cal-legend{display:flex;gap:16px;margin-top:12px;font-size:11.5px;color:var(--slate)}
+.ideal-cal-legend-item.target{color:var(--red-dark)}
+.ideal-cal-legend-item.lease{color:var(--bad)}
+.ideal-cal-offgrid{font-size:12.5px;font-weight:600;color:var(--bad);margin-top:12px}
 </style>
 </head>
 <body>
@@ -354,11 +371,11 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
     <h2>Your Home</h2>
     <div class="home-value">
       <div class="hv-estimate">$328,001 &ndash; $361,673</div>
-      <div class="hv-sub">Estimated value today, based on 5 recent comparable sales &middot; updated 11/20/2026</div>
+      <div class="hv-sub">Estimated value today, based on 5 recent comparable sales &middot; updated 12/05/2026</div>
       
       <div class="hv-gain">You closed at $355,000</div>
       <div class="hv-note">Estimated via a price/sqft trend fit across 5 recent &quot;Harvest Ridge&quot; sold comps (last 12 months) -- tighter than a blind-radius search since every comp is a verified same-subdivision MLS sale. RPR $352,770 and Homebot $355,000 weighted into this estimate (RPR and Homebot agree closely, so the range is tightened further).</div>
-      <ul class="hv-history"><li><span>11/07/2026</span><span>$322,573 – $356,245</span></li><li><span>11/06/2026</span><span>$335,949 – $360,998</span></li></ul>
+      <ul class="hv-history"><li><span>11/20/2026</span><span>$328,001 – $361,673</span></li><li><span>11/07/2026</span><span>$322,573 – $356,245</span></li><li><span>11/06/2026</span><span>$335,949 – $360,998</span></li></ul>
     </div>
     
     <div class="comps-block">
@@ -538,13 +555,13 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
     </details></div>
 
     <h2>Avon Market Snapshot</h2>
-    <p class="section-intro">How the broader Avon market is trending &middot; October 2026 vs. prior year &mdash; not specific to your home (see Your Home above for that).</p>
+    <p class="section-intro">How the broader Avon market is trending &middot; November 2026 vs. prior year &mdash; not specific to your home (see Your Home above for that).</p>
     <div class="area-trend-block">
       <div class="area-trend-tabs"><button class="area-trend-tab active" data-metric="price">Median Sale Price</button><button class="area-trend-tab" data-metric="units">Homes Sold</button><button class="area-trend-tab" data-metric="dom">Median Days on Market</button><button class="area-trend-tab" data-metric="inventory">Active Inventory</button></div>
       <div class="area-trend-label" id="area-trend-label">&nbsp;</div>
       <div id="area-trend-chart"></div>
     </div>
-    <script type="application/json" id="area-trend-data">{"price": [["2026-06-01", 375000.0], ["2026-07-01", 363000.0], ["2026-08-01", 340000.0], ["2026-09-01", 364000.0], ["2026-10-01", 400000.0]], "units": [["2026-06-01", 102.0], ["2026-07-01", 85.0], ["2026-08-01", 73.0], ["2026-09-01", 72.0], ["2026-10-01", 66.0]], "dom": [["2026-06-01", 21.0], ["2026-07-01", 22.0], ["2026-08-01", 35.0], ["2026-09-01", 30.0], ["2026-10-01", 40.0]], "inventory": [["2026-06-01", 167.0], ["2026-07-01", 199.0], ["2026-08-01", 197.0], ["2026-09-01", 220.0], ["2026-10-01", 226.0]]}</script>
+    <script type="application/json" id="area-trend-data">{"price": [["2026-06-01", 375000.0], ["2026-07-01", 363000.0], ["2026-08-01", 340000.0], ["2026-09-01", 364000.0], ["2026-10-01", 400000.0], ["2026-11-01", 361750.0]], "units": [["2026-06-01", 102.0], ["2026-07-01", 85.0], ["2026-08-01", 73.0], ["2026-09-01", 72.0], ["2026-10-01", 66.0], ["2026-11-01", 56.0]], "dom": [["2026-06-01", 21.0], ["2026-07-01", 22.0], ["2026-08-01", 35.0], ["2026-09-01", 30.0], ["2026-10-01", 40.0], ["2026-11-01", 60.0]], "inventory": [["2026-06-01", 167.0], ["2026-07-01", 199.0], ["2026-08-01", 197.0], ["2026-09-01", 220.0], ["2026-10-01", 226.0], ["2026-11-01", 214.0]]}</script>
     <script>
     (function(){
       var data = JSON.parse(document.getElementById('area-trend-data').textContent);
@@ -623,26 +640,32 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
     <div class="area-stats-grid">
       <div class="area-stat">
         <div class="as-label">Median Sale Price</div>
-        <div class="as-value">$400,000</div>
-        <div class="as-delta good">+11.1% YoY</div>
+        <div class="as-value">$361,750</div>
+        <div class="as-delta bad">−3.5% YoY</div>
       </div>
       <div class="area-stat">
         <div class="as-label">Homes Sold</div>
-        <div class="as-value">66</div>
-        <div class="as-delta bad">−20.5% YoY</div>
+        <div class="as-value">56</div>
+        <div class="as-delta bad">−15.2% YoY</div>
       </div>
       <div class="area-stat">
         <div class="as-label">Median Days on Market</div>
-        <div class="as-value">40 days</div>
-        <div class="as-delta bad">+45.5% YoY</div>
+        <div class="as-value">60 days</div>
+        <div class="as-delta bad">+45.1% YoY</div>
       </div>
       <div class="area-stat">
         <div class="as-label">Active Inventory</div>
-        <div class="as-value">226</div>
-        <div class="as-delta good">+14.7% YoY</div>
+        <div class="as-value">214</div>
+        <div class="as-delta good">+9.2% YoY</div>
       </div>
     </div>
-    <div class="area-stats-secondary"><span>New listings: <b>78</b></span><span>$/sqft: <b>$168</b></span></div>
+    <div class="area-stats-secondary"><span>New listings: <b>56</b></span><span>$/sqft: <b>$165</b></span></div>
+    
+
+    
+
+    
+
     
 
     
@@ -803,7 +826,7 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
 
     <div class="footnote">
       Scott White &middot; @properties<br>
-      Last updated 2026-11-20. This page is private to you &mdash; please don't share the link.
+      Last updated 2026-12-05. This page is private to you &mdash; please don't share the link.
     </div>
   </div>
 <script>
