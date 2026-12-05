@@ -9,7 +9,7 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:dee-labeur-D6AVED8L1f8YXaj44fykTQ-under-contract@portal.boughtwithscot
  t.com
-DTSTAMP:20261202T143618Z
+DTSTAMP:20261205T110007Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:Under Contract — 6115 Green Glade Dr\, Whitestown\, IN 46075
@@ -19,7 +19,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:dee-labeur-D6AVED8L1f8YXaj44fykTQ-closing@portal.boughtwithscott.com
-DTSTAMP:20261202T143618Z
+DTSTAMP:20261205T110007Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Closing — 6115 Green Glade Dr\, Whitestown\, IN 46075
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dee-labeur-D6AVED8L1f8YXaj44fykTQ-counter-offer-accepted@portal.bought
  withscott.com
-DTSTAMP:20261202T143618Z
+DTSTAMP:20261205T110007Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Counter Offer Accepted — 6115 Green Glade Dr\, Whitestown\, IN 460
@@ -42,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dee-labeur-D6AVED8L1f8YXaj44fykTQ-final-counter-counter-3-signed@porta
  l.boughtwithscott.com
-DTSTAMP:20261202T143618Z
+DTSTAMP:20261205T110007Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Final Counter (Counter 3) Signed — 6115 Green Glade Dr\, Whitestow
@@ -54,7 +54,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dee-labeur-D6AVED8L1f8YXaj44fykTQ-seller-s-disclosure-received@portal.
  boughtwithscott.com
-DTSTAMP:20261202T143618Z
+DTSTAMP:20261205T110007Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Seller's Disclosure Received — 6115 Green Glade Dr\, Whitestown\, 
@@ -66,7 +66,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dee-labeur-D6AVED8L1f8YXaj44fykTQ-inspection-response-deadline@portal.
  boughtwithscott.com
-DTSTAMP:20261202T143618Z
+DTSTAMP:20261205T110007Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Inspection Response Deadline — 6115 Green Glade Dr\, Whitestown\, 
@@ -78,7 +78,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dee-labeur-D6AVED8L1f8YXaj44fykTQ-hoa-document-deadline@portal.boughtw
  ithscott.com
-DTSTAMP:20261202T143618Z
+DTSTAMP:20261205T110007Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:HOA Document Deadline — 6115 Green Glade Dr\, Whitestown\, IN 4607
@@ -90,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dee-labeur-D6AVED8L1f8YXaj44fykTQ-buyer-inspection-response-submitted@
  portal.boughtwithscott.com
-DTSTAMP:20261202T143618Z
+DTSTAMP:20261205T110007Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Buyer Inspection Response Submitted — 6115 Green Glade Dr\, Whites
@@ -102,7 +102,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dee-labeur-D6AVED8L1f8YXaj44fykTQ-seller-s-inspection-reply-deadline@p
  ortal.boughtwithscott.com
-DTSTAMP:20261202T143618Z
+DTSTAMP:20261205T110007Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Seller's Inspection Reply Deadline — 6115 Green Glade Dr\, Whitest
@@ -114,7 +114,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dee-labeur-D6AVED8L1f8YXaj44fykTQ-buyer-s-reply-to-seller-s-inspection
  -response@portal.boughtwithscott.com
-DTSTAMP:20261202T143618Z
+DTSTAMP:20261205T110007Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Buyer's Reply to Seller's Inspection Response — 6115 Green Glade D
@@ -126,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dee-labeur-D6AVED8L1f8YXaj44fykTQ-inspection-fully-resolved-hvac-confi
  rmed-working@portal.boughtwithscott.com
-DTSTAMP:20261202T143618Z
+DTSTAMP:20261205T110007Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Inspection Fully Resolved (HVAC Confirmed Working) — 6115 Green Gl
