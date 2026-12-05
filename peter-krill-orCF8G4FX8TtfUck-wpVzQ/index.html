@@ -516,13 +516,13 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
     </details></div>
 
     <h2>Plainfield Market Snapshot</h2>
-    <p class="section-intro">How the broader Plainfield market is trending &middot; October 2026 vs. prior year &mdash; not specific to your home (see Your Home above for that).</p>
+    <p class="section-intro">How the broader Plainfield market is trending &middot; November 2026 vs. prior year &mdash; not specific to your home (see Your Home above for that).</p>
     <div class="area-trend-block">
       <div class="area-trend-tabs"><button class="area-trend-tab active" data-metric="price">Median Sale Price</button><button class="area-trend-tab" data-metric="units">Homes Sold</button><button class="area-trend-tab" data-metric="dom">Median Days on Market</button><button class="area-trend-tab" data-metric="inventory">Active Inventory</button></div>
       <div class="area-trend-label" id="area-trend-label">&nbsp;</div>
       <div id="area-trend-chart"></div>
     </div>
-    <script type="application/json" id="area-trend-data">{"price": [["2026-09-01", 356750.0], ["2026-10-01", 385000.0]], "units": [["2026-09-01", 108.0], ["2026-10-01", 104.0]], "dom": [["2026-09-01", 33.0], ["2026-10-01", 33.0]], "inventory": [["2026-09-01", 332.0], ["2026-10-01", 341.0]]}</script>
+    <script type="application/json" id="area-trend-data">{"price": [["2026-09-01", 356750.0], ["2026-10-01", 385000.0], ["2026-11-01", 349950.0]], "units": [["2026-09-01", 108.0], ["2026-10-01", 104.0], ["2026-11-01", 94.0]], "dom": [["2026-09-01", 33.0], ["2026-10-01", 33.0], ["2026-11-01", 51.0]], "inventory": [["2026-09-01", 332.0], ["2026-10-01", 341.0], ["2026-11-01", 335.0]]}</script>
     <script>
     (function(){
       var data = JSON.parse(document.getElementById('area-trend-data').textContent);
@@ -601,26 +601,26 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
     <div class="area-stats-grid">
       <div class="area-stat">
         <div class="as-label">Median Sale Price</div>
-        <div class="as-value">$385,000</div>
-        <div class="as-delta good">+9.2% YoY</div>
+        <div class="as-value">$349,950</div>
+        <div class="as-delta bad">−2.5% YoY</div>
       </div>
       <div class="area-stat">
         <div class="as-label">Homes Sold</div>
-        <div class="as-value">104</div>
-        <div class="as-delta bad">−18.8% YoY</div>
+        <div class="as-value">94</div>
+        <div class="as-delta bad">−6.0% YoY</div>
       </div>
       <div class="area-stat">
         <div class="as-label">Median Days on Market</div>
-        <div class="as-value">33 days</div>
-        <div class="as-delta bad">+43.5% YoY</div>
+        <div class="as-value">51 days</div>
+        <div class="as-delta bad">+24.4% YoY</div>
       </div>
       <div class="area-stat">
         <div class="as-label">Active Inventory</div>
-        <div class="as-value">341</div>
-        <div class="as-delta good">+12.9% YoY</div>
+        <div class="as-value">335</div>
+        <div class="as-delta good">+15.9% YoY</div>
       </div>
     </div>
-    <div class="area-stats-secondary"><span>New listings: <b>128</b></span><span>$/sqft: <b>$172</b></span></div>
+    <div class="area-stats-secondary"><span>New listings: <b>99</b></span><span>$/sqft: <b>$169</b></span></div>
     
 
     
