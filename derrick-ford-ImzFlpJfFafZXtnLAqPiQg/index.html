@@ -371,11 +371,11 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
     <h2>Your Home</h2>
     <div class="home-value">
       <div class="hv-estimate">$526,896 &ndash; $557,839</div>
-      <div class="hv-sub">Estimated value today, based on 6 recent comparable sales &middot; updated 11/20/2026</div>
+      <div class="hv-sub">Estimated value today, based on 6 recent comparable sales &middot; updated 12/05/2026</div>
       
       <div class="hv-gain positive">&#9650; Up $7,368 since you closed at $535,000</div>
       <div class="hv-note">Estimated via a price/sqft trend fit across 6 recent &quot;Village Walk&quot; sold comps (last 12 months) -- tighter than a blind-radius search since every comp is a verified same-subdivision MLS sale. RPR $529,990 and Homebot $536,255 weighted into this estimate (RPR and Homebot agree closely, so the range is tightened further).</div>
-      <ul class="hv-history"><li><span>11/07/2026</span><span>$532,444 – $563,386</span></li><li><span>11/06/2026</span><span>$469,756 – $542,178</span></li></ul>
+      <ul class="hv-history"><li><span>11/20/2026</span><span>$526,896 – $557,839</span></li><li><span>11/07/2026</span><span>$532,444 – $563,386</span></li><li><span>11/06/2026</span><span>$469,756 – $542,178</span></li></ul>
     </div>
     
     <div class="comps-block">
@@ -555,13 +555,13 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
     </details></div>
 
     <h2>Zionsville Market Snapshot</h2>
-    <p class="section-intro">How the broader Zionsville market is trending &middot; October 2026 vs. prior year &mdash; not specific to your home (see Your Home above for that).</p>
+    <p class="section-intro">How the broader Zionsville market is trending &middot; November 2026 vs. prior year &mdash; not specific to your home (see Your Home above for that).</p>
     <div class="area-trend-block">
       <div class="area-trend-tabs"><button class="area-trend-tab active" data-metric="price">Median Sale Price</button><button class="area-trend-tab" data-metric="units">Homes Sold</button><button class="area-trend-tab" data-metric="dom">Median Days on Market</button><button class="area-trend-tab" data-metric="inventory">Active Inventory</button></div>
       <div class="area-trend-label" id="area-trend-label">&nbsp;</div>
       <div id="area-trend-chart"></div>
     </div>
-    <script type="application/json" id="area-trend-data">{"price": [["2026-06-01", 725000.0], ["2026-07-01", 685658.0], ["2026-08-01", 689500.0], ["2026-09-01", 802530.0], ["2026-10-01", 765000.0]], "units": [["2026-06-01", 72.0], ["2026-07-01", 56.0], ["2026-08-01", 50.0], ["2026-09-01", 43.0], ["2026-10-01", 39.0]], "dom": [["2026-06-01", 5.0], ["2026-07-01", 17.0], ["2026-08-01", 16.0], ["2026-09-01", 13.0], ["2026-10-01", 21.0]], "inventory": [["2026-06-01", 72.0], ["2026-07-01", 76.0], ["2026-08-01", 75.0], ["2026-09-01", 102.0], ["2026-10-01", 108.0]]}</script>
+    <script type="application/json" id="area-trend-data">{"price": [["2026-06-01", 725000.0], ["2026-07-01", 685658.0], ["2026-08-01", 689500.0], ["2026-09-01", 802530.0], ["2026-10-01", 765000.0], ["2026-11-01", 782500.0]], "units": [["2026-06-01", 72.0], ["2026-07-01", 56.0], ["2026-08-01", 50.0], ["2026-09-01", 43.0], ["2026-10-01", 39.0], ["2026-11-01", 36.0]], "dom": [["2026-06-01", 5.0], ["2026-07-01", 17.0], ["2026-08-01", 16.0], ["2026-09-01", 13.0], ["2026-10-01", 21.0], ["2026-11-01", 25.0]], "inventory": [["2026-06-01", 72.0], ["2026-07-01", 76.0], ["2026-08-01", 75.0], ["2026-09-01", 102.0], ["2026-10-01", 108.0], ["2026-11-01", 99.0]]}</script>
     <script>
     (function(){
       var data = JSON.parse(document.getElementById('area-trend-data').textContent);
@@ -640,26 +640,26 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
     <div class="area-stats-grid">
       <div class="area-stat">
         <div class="as-label">Median Sale Price</div>
-        <div class="as-value">$765,000</div>
-        <div class="as-delta bad">−4.1% YoY</div>
+        <div class="as-value">$782,500</div>
+        <div class="as-delta bad">−3.7% YoY</div>
       </div>
       <div class="area-stat">
         <div class="as-label">Homes Sold</div>
-        <div class="as-value">39</div>
-        <div class="as-delta bad">−7.1% YoY</div>
+        <div class="as-value">36</div>
+        <div class="as-delta flat">+0.0% YoY</div>
       </div>
       <div class="area-stat">
         <div class="as-label">Median Days on Market</div>
-        <div class="as-value">21 days</div>
-        <div class="as-delta good">−44.6% YoY</div>
+        <div class="as-value">25 days</div>
+        <div class="as-delta bad">+104.2% YoY</div>
       </div>
       <div class="area-stat">
         <div class="as-label">Active Inventory</div>
-        <div class="as-value">108</div>
-        <div class="as-delta good">+45.9% YoY</div>
+        <div class="as-value">99</div>
+        <div class="as-delta good">+59.7% YoY</div>
       </div>
     </div>
-    <div class="area-stats-secondary"><span>New listings: <b>55</b></span><span>$/sqft: <b>$210</b></span></div>
+    <div class="area-stats-secondary"><span>New listings: <b>34</b></span><span>$/sqft: <b>$230</b></span></div>
     
 
     
@@ -826,7 +826,7 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
 
     <div class="footnote">
       Scott White &middot; @properties<br>
-      Last updated 2026-12-01. This page is private to you &mdash; please don't share the link.
+      Last updated 2026-12-05. This page is private to you &mdash; please don't share the link.
     </div>
   </div>
 <script>
