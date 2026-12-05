@@ -239,6 +239,23 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
 .as-delta.bad{color:var(--bad)}
 .as-delta.flat{color:var(--slate)}
 .area-stats-secondary{display:flex;justify-content:space-between;font-size:12.5px;color:var(--charcoal);margin-bottom:20px}
+
+.ideal-cal{background:var(--white);border:1px solid var(--cloud);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);margin-bottom:20px}
+.ideal-cal-head{font-size:14.5px;font-weight:600;color:var(--charcoal);margin-bottom:8px}
+.ideal-cal-note{font-size:12.5px;color:var(--slate);line-height:1.5;margin-bottom:12px}
+.ideal-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:4px}
+.ideal-cal-dow{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--slate);text-align:center;padding-bottom:4px}
+.ideal-cal-day{position:relative;aspect-ratio:1;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12.5px;font-weight:600;color:var(--charcoal);background:var(--paper)}
+.ideal-cal-day.pad{background:transparent}
+.ideal-cal-day.today{box-shadow:inset 0 0 0 2px var(--gold)}
+.ideal-cal-day.target{background:var(--red);color:var(--white)}
+.ideal-cal-day.lease:not(.target){box-shadow:inset 0 0 0 2px var(--bad);color:var(--bad)}
+.ideal-cal-num{line-height:1}
+.ideal-cal-tag{position:absolute;bottom:-2px;font-size:7px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+.ideal-cal-legend{display:flex;gap:16px;margin-top:12px;font-size:11.5px;color:var(--slate)}
+.ideal-cal-legend-item.target{color:var(--red-dark)}
+.ideal-cal-legend-item.lease{color:var(--bad)}
+.ideal-cal-offgrid{font-size:12.5px;font-weight:600;color:var(--bad);margin-top:12px}
 </style>
 </head>
 <body>
@@ -406,8 +423,88 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
     </details></div>
 
     <h2>Kokomo Market Snapshot</h2>
-    <p class="section-intro">How the broader Kokomo market is trending &middot; October 2026 vs. prior year &mdash; not specific to your home (see Your Home above for that).</p>
-    
+    <p class="section-intro">How the broader Kokomo market is trending &middot; November 2026 vs. prior year &mdash; not specific to your home (see Your Home above for that).</p>
+    <div class="area-trend-block">
+      <div class="area-trend-tabs"><button class="area-trend-tab active" data-metric="price">Median Sale Price</button><button class="area-trend-tab" data-metric="units">Homes Sold</button><button class="area-trend-tab" data-metric="dom">Median Days on Market</button><button class="area-trend-tab" data-metric="inventory">Active Inventory</button></div>
+      <div class="area-trend-label" id="area-trend-label">&nbsp;</div>
+      <div id="area-trend-chart"></div>
+    </div>
+    <script type="application/json" id="area-trend-data">{"price": [["2026-10-01", 194500.0], ["2026-11-01", 194500.0]], "units": [["2026-10-01", 128.0], ["2026-11-01", 128.0]], "dom": [["2026-10-01", 23.0], ["2026-11-01", 23.0]], "inventory": [["2026-10-01", 309.0], ["2026-11-01", 309.0]]}</script>
+    <script>
+    (function(){
+      var data = JSON.parse(document.getElementById('area-trend-data').textContent);
+      var chartEl = document.getElementById('area-trend-chart');
+      var labelEl = document.getElementById('area-trend-label');
+      var tabs = document.querySelectorAll('.area-trend-tab');
+
+      var META = {
+        price: {title: 'Median Sale Price', fmt: fmtPrice},
+        units: {title: 'Homes Sold', fmt: fmtInt},
+        dom: {title: 'Median Days on Market', fmt: function(v){ return Math.round(v) + ' days'; }},
+        inventory: {title: 'Active Inventory', fmt: fmtInt}
+      };
+
+      function fmtInt(v) { return Math.round(v).toLocaleString('en-US'); }
+      function fmtPrice(v) {
+        if (v >= 1000000) { return '$' + (v/1000000).toFixed(2).replace(/\.?0+$/, '') + 'M'; }
+        return '$' + Math.round(v/1000) + 'K';
+      }
+
+      function render(metric) {
+        var points = data[metric] || [];
+        var meta = META[metric];
+        if (points.length < 2) {
+          labelEl.textContent = meta.title;
+          chartEl.innerHTML = '<div style="font-size:12.5px;color:var(--slate);padding:16px 0">Not enough months on file yet for this one.</div>';
+          return;
+        }
+        labelEl.textContent = meta.title + ' \u2014 Last ' + points.length + ' Months';
+
+        var W = 640, H = 220, padL = 60, padR = 18, padT = 16, padB = 30;
+        var plotW = W - padL - padR, plotH = H - padT - padB;
+        var vals = points.map(function(p) { return p[1]; });
+        var minV = Math.min.apply(null, vals), maxV = Math.max.apply(null, vals);
+        var span = (maxV - minV) || (maxV * 0.1) || 1;
+        var yMin = Math.max(0, minV - span * 0.2), yMax = maxV + span * 0.2;
+
+        function xPix(i) { return points.length > 1 ? padL + (i / (points.length - 1)) * plotW : padL; }
+        function yPix(v) { return padT + plotH - (v - yMin) / (yMax - yMin) * plotH; }
+
+        var parts = [];
+        for (var i = 0; i < 4; i++) {
+          var v = yMin + (yMax - yMin) * i / 3;
+          var y = yPix(v);
+          parts.push('<line x1="' + padL + '" x2="' + (W - padR) + '" y1="' + y.toFixed(1) + '" y2="' + y.toFixed(1) + '" stroke="var(--cloud)" stroke-width="1"/>');
+          parts.push('<text x="' + (padL - 8) + '" y="' + (y + 4).toFixed(1) + '" text-anchor="end" font-size="10.5" fill="var(--slate)">' + meta.fmt(v) + '</text>');
+        }
+        points.forEach(function(p, i) {
+          var d = new Date(p[0] + 'T00:00:00');
+          parts.push('<text x="' + xPix(i).toFixed(1) + '" y="' + (H - padB + 20) + '" text-anchor="middle" font-size="10.5" fill="var(--slate)">' + d.toLocaleDateString('en-US', {month: 'short'}) + '</text>');
+        });
+        parts.push('<line x1="' + padL + '" x2="' + (W - padR) + '" y1="' + (H - padB) + '" y2="' + (H - padB) + '" stroke="var(--mist)" stroke-width="1"/>');
+
+        var linePts = points.map(function(p, i) { return xPix(i).toFixed(1) + ',' + yPix(p[1]).toFixed(1); }).join(' ');
+        parts.push('<polyline points="' + linePts + '" fill="none" stroke="var(--red)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>');
+        points.forEach(function(p, i) {
+          parts.push('<circle cx="' + xPix(i).toFixed(1) + '" cy="' + yPix(p[1]).toFixed(1) + '" r="4.5" fill="var(--red)"/>');
+        });
+        var lastI = points.length - 1;
+        parts.push('<text x="' + xPix(lastI).toFixed(1) + '" y="' + (yPix(points[lastI][1]) - 12).toFixed(1) + '" text-anchor="end" font-size="12.5" font-weight="700" fill="var(--red-dark)">' + meta.fmt(points[lastI][1]) + '</text>');
+
+        chartEl.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" height="auto" role="img" aria-label="' + meta.title + ' trend">' + parts.join('') + '</svg>';
+      }
+
+      tabs.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          tabs.forEach(function(b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          render(btn.getAttribute('data-metric'));
+        });
+      });
+
+      render('price');
+    })();
+    </script>
     <div class="area-stats-grid">
       <div class="area-stat">
         <div class="as-label">Median Sale Price</div>
@@ -431,6 +528,12 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
       </div>
     </div>
     <div class="area-stats-secondary"><span>New listings: <b>148</b></span></div>
+    
+
+    
+
+    
+
     
 
     
