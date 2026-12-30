@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scott White Transaction Portal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1417 Royal Lake Drive\, Indianapolis\, IN 46228 Transaction T
+ imeline
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-under-contract@portal.boughtwithsc
+ ott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Under Contract — 1417 Royal Lake Drive\, Indianapolis\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-counter-1-signed-price-348-000-con
+ cessions-5-000@portal.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Counter 1 Signed (Price $348\,000\, Concessions $5\,000) — 1417 Ro
+ yal Lake Drive\, Indianapolis\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-counter-2-signed-price-345-000-con
+ cessions-8-000@portal.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Counter 2 Signed (Price $345\,000\, Concessions $8\,000) — 1417 Ro
+ yal Lake Drive\, Indianapolis\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-final-counter-counter-3-signed-acc
+ epted-terms@portal.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final Counter (Counter 3) Signed - Accepted Terms — 1417 Royal Lak
+ e Drive\, Indianapolis\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-seller-s-disclosure-received@porta
+ l.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Seller's Disclosure Received — 1417 Royal Lake Drive\, Indianapoli
+ s\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-earnest-money-due-3-000@portal.bou
+ ghtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Earnest Money Due ($3\,000) — 1417 Royal Lake Drive\, Indianapolis
+ \, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-hoa-document-deadline@portal.bough
+ twithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:HOA Document Deadline — 1417 Royal Lake Drive\, Indianapolis\, IN 
+ 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-inspection-response-deadline@porta
+ l.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Inspection Response Deadline — 1417 Royal Lake Drive\, Indianapoli
+ s\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-closing@portal.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Closing — 1417 Royal Lake Drive\, Indianapolis\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-financing-application-deadline@por
+ tal.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Financing Application Deadline — 1417 Royal Lake Drive\, Indianapo
+ lis\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-loan-approval-deadline@portal.boug
+ htwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Loan Approval Deadline — 1417 Royal Lake Drive\, Indianapolis\, IN
+  46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-homeowner-s-insurance-deadline@por
+ tal.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Homeowner's Insurance Deadline — 1417 Royal Lake Drive\, Indianapo
+ lis\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-home-inspection-scheduled@portal.b
+ oughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Home Inspection Scheduled — 1417 Royal Lake Drive\, Indianapolis\,
+  IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-appraisal-completed@portal.boughtw
+ ithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Appraisal Completed — 1417 Royal Lake Drive\, Indianapolis\, IN 46
+ 228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-final-loan-approval-received@porta
+ l.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final Loan Approval Received — 1417 Royal Lake Drive\, Indianapoli
+ s\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-seller-s-inspection-response-recei
+ ved@portal.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Seller's Inspection Response Received — 1417 Royal Lake Drive\, In
+ dianapolis\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-seller-reply-to-buyer-s-inspection
+ -response-2-due@portal.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Seller Reply to Buyer's Inspection Response #2 Due — 1417 Royal La
+ ke Drive\, Indianapolis\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:molly-fisher-jNOASA6lqF6SvvXAW6NR5g-fireplace-repair-by-ace-home-servi
+ ces@portal.boughtwithscott.com
+DTSTAMP:20261230T122623Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Fireplace Repair by ACE Home Services — 1417 Royal Lake Drive\, In
+ dianapolis\, IN 46228
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/molly-
+ fisher-jNOASA6lqF6SvvXAW6NR5g/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
